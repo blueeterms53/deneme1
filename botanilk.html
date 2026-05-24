@@ -1,0 +1,187 @@
+```html id="5fz9kq"
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lego Botanicals</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background-image: url('imageflower.webp');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            min-height: 100vh;
+
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* HEADER */
+        header{
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.85);
+            padding: 18px 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        nav{
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        nav a{
+            color: #222;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover{
+            color: #d11a2a;
+        }
+
+        /* ANA İÇERİK */
+        .main-content{
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 120px 20px 50px;
+        }
+
+        .container{
+            background-color: rgba(255,255,255,0.92);
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            max-width: 700px;
+            width: 90%;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .container h1{
+            color: #2d7a38;
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+
+        .container p{
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .container a{
+            color: #0066cc;
+            font-size: 16px;
+            word-break: break-word;
+        }
+
+        .container a:hover{
+            color: #d11a2a;
+        }
+
+        .extra-text{
+            margin-top: 25px;
+            font-weight: bold;
+            color: #2d2d2d;
+        }
+
+        /* FOOTER */
+        footer{
+            width: 100%;
+            background-color: rgba(0,0,0,0.85);
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-size: 14px;
+            margin-top: auto;
+        }
+
+        /* MOBİL */
+        @media(max-width: 600px){
+
+            nav{
+                gap: 15px;
+            }
+
+            nav a{
+                font-size: 14px;
+            }
+
+            .container h1{
+                font-size: 28px;
+            }
+
+            .container p{
+                font-size: 16px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="art.html">Lego Art</a>
+            <a href="teknik.html">Lego Technic</a>
+            <a href="botanil.html">Lego Botanicals</a>
+            <a href="starwars.html">Lego Star Wars</a>
+        </nav>
+    </header>
+
+    <!-- ANA İÇERİK -->
+    <div class="main-content">
+
+        <div class="container">
+
+            <h1>Lego Botanik Serisi</h1>
+
+            <p>
+                Daha detaylı bilgi için Legonun sitesini ziyaret edebilirsiniz.
+            </p>
+
+            <a href="https://lego.tr/themes/lego-botanik-cicekler?utm_source=google&utm_medium=cpc&utm_campaign=GO-TR-TR-BR-PS-BUY-CREATE-BOTANICALS-SHOP-BP-MM-ALL-CIDNA00000-THEME-BOTANICALS-ADLT-ADT&utm_content=193059990612&utm_term=lego%20botanik%20koleksiyonu&gad_source=1&gad_campaignid=23209678250&gbraid=0AAAABAVAu-tTOJ2BS9Bg-mofzfFvYHSwM&gclid=EAIaIQobChMIo_WDxNXRlAMVrFSRBR3aQCS9EAAYASAAEgLwmfD_BwE" target="_blank">
+                Lego Botanik Koleksiyonu Sitesini Ziyaret Et
+            </a>
+
+            <p class="extra-text">
+                Eğer sevdiğiniz insanlara hiç solmayacak çiçekler hediye etmek istiyorsanız, 
+                bu seri çok hoşunuza gidecek!
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        Bu sitenin bütün hakları bu sitenin geliştiricisi Berra Ersin'e aittir.
+    </footer>
+
+</body>
+</html>
+```
